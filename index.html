@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Nikhil Pratapagiri - Personal Website</title>
+    <link rel="stylesheet" href="style.css"/>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="#about" class="nav-logo">Nikhil P.</a>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+                    <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- About Section -->
+        <section id="about" class="section about-section animate-on-scroll">
+            <div class="container about-content">
+                <div class="about-text">
+                    <h1 id="animated-text"></h1>
+                    <p>I'm passionate about leveraging technology to create innovative solutions and user-friendly applications. Always eager to learn and take on new challenges.</p>
+                </div>
+                <div class="about-image">
+                    <img src="nprat.jpg" alt="Nikhil Pratapagiri" class="profile-photo"/>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section animate-on-scroll">
+            <div class="container">
+                <h2><i class="fas fa-briefcase"></i> Experience</h2>
+                <div class="timeline">
+                    <div class="timeline-item animate-on-scroll">
+                        <div class="timeline-content">
+                            <h3>Software Automation Engineer Intern</h3>
+                            <span class="company">Hewlett Packard Enterprise | May 2025 - August 2025</span>
+                            <ul>
+                                <li>Built a full automation pipeline in Python that automated the retrieval and consolidation of server and router IDs from multiple internal platforms. Leveraged Pandas for data parsing and cleanup, and integrated SQL queries from Snowflake data warehouse to ensure consistency and accuracy for device installation location.</li>
+                                <li>Designed and deployed a Flask-based internal web application with an intuitive GUI, allowing managers to easily search, identify, and export hardware product data. Replaced a legacy system and cut report generation by 75%.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item animate-on-scroll">
+                        <div class="timeline-content">
+                            <h3>Associate Software Engineer Intern</h3>
+                            <span class="company">Vitality Labs | Summer 2024</span>
+                            <ul>
+                                <li>Built cross-platform fitness app with React Native.</li>
+                                <li>Designed UI/UX in Figma.</li>
+                                <li>Integrated OpenAI APIs for personalized fitness recommendations.</li>
+                                <li>Deployed app on AWS, worked in agile teams.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item animate-on-scroll">
+                        <div class="timeline-content">
+                            <h3>Technology Intern</h3>
+                            <span class="company">NortheastBiogas Initiative | Oct 2024–Present</span>
+                            <ul>
+                                <li>Backend development using Django & MySQL.</li>
+                                <li>Created data dashboards in Tableau.</li>
+                                <li>Developed sensor systems with Arduino.</li>
+                                <li>Refreshed UI/UX with HTML, CSS, JS.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item animate-on-scroll">
+                        <div class="timeline-content">
+                            <h3>Research Assistant</h3>
+                            <span class="company">UMass Early Scholars Program</span>
+                            <ul>
+                                <li>Studied LLMs like ChatGPT.</li>
+                                <li>Analyzed input-output prompt effectiveness.</li>
+                                <li>Automated testing with Python & Pandas.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item animate-on-scroll">
+                        <div class="timeline-content">
+                            <h3>Cybersecurity Club Member</h3>
+                            <span class="company">UMass Amherst</span>
+                            <ul>
+                                <li>Used UTM emulator for Linux simulations.</li>
+                                <li>Conducted network vulnerability assessments.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section bg-darker animate-on-scroll">
+            <div class="container">
+                <h2><i class="fas fa-user-graduate"></i> Education</h2>
+                <div class="education-item animate-on-scroll">
+                    <h3>University of Massachusetts Amherst</h3>
+                    <p>Bachelor of Science in Computer Science, GPA: 3.8</p>
+                    <p>Commonwealth Honors College | Expected May 2027</p>
+                    <h4>Relevant Coursework:</h4>
+                    <ul class="course-list">
+                        <li>Data Structures (Java)</li>
+                        <li>Object-Oriented Programming (Java)</li>
+                        <li>Programming Methodology (TypeScript, Jest)</li>
+                        <li>Software Engineering</li>
+                        <li>Discrete Math</li>
+                        <li>Algorithms</li>
+                        <li>Computer Systems Principles (C)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section animate-on-scroll">
+            <div class="container">
+                <h2><i class="fas fa-laptop-code"></i> Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card animate-on-scroll">
+                        <h3>Creme Cutz Shoppe</h3>
+                        <p>Full-stack barbershop web application built with the MERN stack (MongoDB, Express, React, Node.js).</p>
+                        <span class="tech-stack">MERN Stack</span>
+                    </div>
+                    <div class="project-card animate-on-scroll">
+                        <h3>URateMyCourse</h3>
+                        <p>UMass CS course review platform developed during HackUMass 2024.</p>
+                        <span class="tech-stack">Django, PostgreSQL, JavaScript</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section bg-darker animate-on-scroll">
+            <div class="container">
+                <h2><i class="fas fa-cogs"></i> Skills & Tools</h2>
+                <div class="skills-grid">
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">Angular</span>
+                    <span class="skill-tag">Vue</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">TypeScript</span>
+                    <span class="skill-tag">Java</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">C</span>
+                    <span class="skill-tag">C++</span>
+                    <span class="skill-tag">SQL</span>
+                    <span class="skill-tag">HTML</span>
+                    <span class="skill-tag">CSS</span>
+                    <span class="skill-tag">Flask</span>
+                    <span class="skill-tag">Django</span>
+                    <span class="skill-tag">React Native</span>
+                    <span class="skill-tag">Swift</span>
+                    <span class="skill-tag">Kotlin</span>
+                    <span class="skill-tag">MongoDB</span>
+                    <span class="skill-tag">PostgreSQL</span>
+                    <span class="skill-tag">MySQL</span>
+                    <span class="skill-tag">AWS</span>
+                    <span class="skill-tag">GCP</span>
+                    <span class="skill-tag">Azure</span>
+                    <span class="skill-tag">Jira</span>
+                    <span class="skill-tag">GitHub</span>
+                    <span class="skill-tag">Figma</span>
+                    <span class="skill-tag">Tailwind CSS</span>
+                    <span class="skill-tag">UI/UX Design</span>
+                    <span class="skill-tag">Agile Dev</span>
+                    <span class="skill-tag">MATLAB</span>
+                    <span class="skill-tag">Arduino</span>
+                    <span class="skill-tag">NLP</span>
+                    <span class="skill-tag">LLMs</span>
+                    <span class="skill-tag">Streamlit</span>
+                    <span class="skill-tag">DevSecOps</span>
+                </div>
+                <h3><i class="fas fa-language"></i> Languages</h3>
+                <ul class="language-list">
+                    <li>English (Fluent)</li>
+                    <li>Telugu (Advanced)</li>
+                    <li>French (Proficient)</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section animate-on-scroll">
+            <div class="container">
+                <h2><i class="fas fa-envelope"></i> Get In Touch</h2>
+                <div class="contact-info">
+                    <p><i class="fas fa-envelope-open-text"></i> <a href="mailto:nikhilpratapagiri@gmail.com">nikhilpratapagiri@gmail.com</a></p>
+                    <p><i class="fas fa-map-marker-alt"></i> Greater Boston Area</p>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/nikhil-pratapagiri/" target="_blank" aria-label="LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/NikhilPrat/github.io" target="_blank" aria-label="GitHub Profile"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Nikhil Pratapagiri</p>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
